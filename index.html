@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prathamesh Tandale - Portfolio</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <a href="#hero" class="logo">Prathamesh Tandale</a>
+        
+        <button class="mobile-menu-btn" id="menuToggle" aria-label="Toggle Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div class="nav-wrapper" id="navWrapper">
+            <nav class="nav-links">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+            </nav>
+            <div class="social-icons">
+                <a href="mailto:prathameshtandale724@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://github.com/pt1402"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/prathamesh-tandale/"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#contact"><i class="fa-solid fa-pencil"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section id="hero">
+            <div class="hero-content">
+                <div class="hero-image">
+                    <img src="prathamesh-corporate-office-photo.png" alt="Prathamesh Tandale">
+                </div>
+                <div class="hero-text">
+                    <h1 class="hero-title">hi, <span class="highlight">prathamesh</span> here.<span class="cursor">|</span></h1>
+                    <p class="hero-desc">
+                        I'm a First-year Computer Engineering student at MIT Academy of Engineering, passionate about
+                        coding, problem-solving, and building innovative tech solutions.
+                    </p>
+                    <a href="#contact" class="btn-primary">
+                        <i class="fa-solid fa-pencil"></i> Get in Touch!
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2 class="section-heading"><strong class="highlight">/</strong> about me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a first-year <strong>Computer Engineering</strong> student at <strong class="highlight">MIT
+                            Academy of Engineering, Pune</strong>. With a strong foundation in programming fundamentals
+                        and a keen interest in software development, I'm constantly exploring new technologies and
+                        building projects to enhance my skills.
+                        <br><br>I enjoy solving coding challenges, participating in hackathons, and collaborating with
+                        peers on innovative projects. My goal is to become a proficient software engineer and contribute
+                        to meaningful technological advancements.
+                    </p>
+                    <p>Here are some technologies I have been working with:</p>
+                    <ul class="tech-list">
+                        <li>C</li>
+                        <li>Python</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>Javascript ES6+</li>
+                        <li>Bootstrap</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="prathamesh-portrait0.jpg" alt="Prathamesh Tandale">
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2 class="section-heading"><strong class="highlight">/</strong> experience</h2>
+            <div class="experience-container">
+                <div class="tabs">
+                    <button class="tab-btn active" onclick="openTab(event, 'campus')">CAMPUS ACTIVITIES</button>
+                    <button class="tab-btn" onclick="openTab(event, 'internships')">INTERNSHIPS</button>
+                </div>
+
+                <div class="tab-content" id="internships">
+                    <h3 class="job-title">Web Development Intern @ <span class="highlight"> CompanyX</span></h3>
+                    <p class="job-date">MONTH YYYY - MONTH YYYY</p>
+                    <ul class="job-details">
+                        <li>Highlight 01</li>
+                        <li>Highlight 02</li>
+                    </ul>
+                </div>
+
+                <div class="tab-content active" id="campus">
+                    <h3 class="job-title">Top 50 @ <span class="highlight">Google Cloud Study Jams 2025</span></h3>
+                    <p class="job-date">September 2025</p>
+                    <ul class="job-details">
+                        <li>Completed 19 Skill Badges and an Arcade</li>
+                        <li>Finished 35th and Won goodies</li>
+                    </ul>
+                    <br><br>
+                    <h3 class="job-title">Participant @ <span class="highlight">Datathon 2026</span></h3>
+                    <p class="job-date">March 2026</p>
+                    <ul class="job-details">
+                        <li>Worked with Databases</li>
+                        <li>Implemented a Full Stack Lost and Found Application</li>
+                    </ul>
+                    <br><br>
+                    <h3 class="job-title">Participant @ <span class="highlight">PromptWars</span></h3>
+                    <p class="job-date">September 2025</p>
+                    <ul class="job-details">
+                        <li>Worked with Lovable</li>
+                        <li>Exposed to Prompt Engineering</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2 class="section-heading"><strong class="highlight">/</strong> projects</h2>
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <div class="project-top">
+                        <i class="fa-regular fa-folder folder-icon"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/pt1402/prathamesh-tandale-portfolio"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://prathamesh-tandale-portfolio.vercel.app/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Personal Portfolio Website</h3>
+                    <p class="project-desc">Created a responsive portfolio website using HTML and CSS to showcase my
+                        projects and skills.</p>
+                    <div class="project-tech">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>Responsive Design</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-top">
+                        <i class="fa-regular fa-folder folder-icon"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/pt1402/lost-and-found"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://lost-and-found-smoky.vercel.app/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Lost & Found Website</h3>
+                    <p class="project-desc">Created a full stack lost and found application using Firebase and React.</p>
+                    <div class="project-tech">
+                        <span>Firebase</span>
+                        <span>Next.js</span>
+                        <span>TailwindCSS</span>
+                        <span>TypeScript</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-top">
+                        <i class="fa-regular fa-folder folder-icon"></i>
+                        <div class="project-links">
+                            <a href="#"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Calculator in C</h3>
+                    <p class="project-desc">Developed a command-line calculator program implementing basic arithmetic
+                        operations and functions.</p>
+                    <div class="project-tech">
+                        <span>C Programming</span>
+                        <span>CLI</span>
+                        <span>Math Functions</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 class="section-heading"><strong class="highlight">/</strong> get in touch</h2>
+            <div class="contact-container">
+                <div class="contact-box">
+                    <h3 class="contact-title">Send a Message</h3>
+                    <form action="#" method="POST" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                            </div>
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+                        </div>
+    
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Tell me about your project or opportunity..." required></textarea>
+                        </div>
+    
+                        <button type="submit" class="btn-primary submit-btn">
+                            <i class="fa-regular fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+    
+                <div class="contact-box">
+                    <h3 class="contact-title">Contact Information</h3>
+    
+                    <div class="contact-cards">
+                        <a href="mailto:prathameshtandale724@gmail.com" target="_blank" class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fa-regular fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p>prathameshtandale724@gmail.com</p>
+                            </div>
+                        </a>
+    
+                        <a href="tel:+917038383203" target="_blank" class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fa-brands fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Mobile</h4>
+                                <p>+91 7038383203</p>
+                            </div>
+                        </a>
+    
+                        <a href="https://www.linkedin.com/in/prathamesh-tandale/" target="_blank" class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>LinkedIn</h4>
+                                <p>linkedin.com/in/prathamesh-tandale</p>
+                            </div>
+                        </a>
+    
+                        <a href="https://github.com/pt1402" target="_blank" class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fa-brands fa-github"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>GitHub</h4>
+                                <p>github.com/pt1402</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-line">
+            Made with <i class="fa-regular fa-heart icon-red"></i> & <i class="fa-solid fa-code icon-blue"></i> by
+            <span class="footer-name">PRATHAMESH TANDALE</span>
+        </div>
+        <div class="footer-line">
+            <i class="fa-solid fa-mug-hot icon-coffee"></i> Powered by Passion and Endless Curiosity
+        </div>
+        <div class="footer-line footer-copyright">
+            © 2026 Prathamesh Tandale | Code with Purpose, Build with Precision.
+        </div>
+        <div class="footer-quote">
+            "First, solve the problem. Then, write the code." — John Johnson
+        </div>
+    </footer>
+
+    <script>
+        // Experience Tabs Logic
+        function openTab(evt, companyName) {
+            var i, tabcontent, tablinks;
+
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].className = tabcontent[i].className.replace(" active", "");
+            }
+
+            tablinks = document.getElementsByClassName("tab-btn");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].className = tablinks[i].className.replace(" active", "");
+            }
+
+            document.getElementById(companyName).className += " active";
+            evt.currentTarget.className += " active";
+        }
+
+        // Mobile Menu Logic
+        const menuToggle = document.getElementById('menuToggle');
+        const navWrapper = document.getElementById('navWrapper');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        menuToggle.addEventListener('click', () => {
+            navWrapper.classList.toggle('active');
+            const icon = menuToggle.querySelector('i');
+            if (navWrapper.classList.contains('active')) {
+                icon.classList.replace('fa-bars', 'fa-xmark');
+            } else {
+                icon.classList.replace('fa-xmark', 'fa-bars');
+            }
+        });
+
+        // Close menu when clicking a link
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navWrapper.classList.remove('active');
+                menuToggle.querySelector('i').classList.replace('fa-xmark', 'fa-bars');
+            });
+        });
+    </script>
+
+</body>
+</html>
